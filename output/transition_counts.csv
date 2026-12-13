@@ -1,0 +1,9 @@
+seg2020,New,Lapsed,At-Risk,Light,Regular,Loyal,VIP
+New,0,36,24,64,52,28,9
+Lapsed,0,101,34,126,41,13,6
+At-Risk,0,35,19,87,32,12,1
+Light,0,109,92,568,369,113,6
+Regular,0,28,57,248,621,344,58
+Loyal,0,12,18,43,280,582,183
+VIP,0,4,8,6,22,135,276
+Not yet customer,35,18,9,46,21,13,2

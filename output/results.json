@@ -1,0 +1,630 @@
+{
+ "n_train": 4902,
+ "n_test": 5046,
+ "share_2020": {
+  "New": 0.0435,
+  "Lapsed": 0.0655,
+  "At-Risk": 0.0379,
+  "Light": 0.2564,
+  "Regular": 0.2766,
+  "Loyal": 0.2281,
+  "VIP": 0.092
+ },
+ "share_2022": {
+  "New": 0.0069,
+  "Lapsed": 0.068,
+  "At-Risk": 0.0517,
+  "Light": 0.2354,
+  "Regular": 0.285,
+  "Loyal": 0.2457,
+  "VIP": 0.1072
+ },
+ "count_2020": {
+  "New": 213,
+  "Lapsed": 321,
+  "At-Risk": 186,
+  "Light": 1257,
+  "Regular": 1356,
+  "Loyal": 1118,
+  "VIP": 451
+ },
+ "kmeans": {
+  "3": {
+   "silhouette": 0.39,
+   "max_share": 0.456,
+   "min_share": 0.13
+  },
+  "4": {
+   "silhouette": 0.378,
+   "max_share": 0.402,
+   "min_share": 0.038
+  },
+  "5": {
+   "silhouette": 0.36,
+   "max_share": 0.32,
+   "min_share": 0.037
+  },
+  "6": {
+   "silhouette": 0.349,
+   "max_share": 0.239,
+   "min_share": 0.035
+  },
+  "7": {
+   "silhouette": 0.334,
+   "max_share": 0.212,
+   "min_share": 0.035
+  }
+ },
+ "kmeans5_vs_rules": {
+  "0": {
+   "New": 46,
+   "Lapsed": 0,
+   "At-Risk": 0,
+   "Light": 322,
+   "Regular": 397,
+   "Loyal": 28,
+   "VIP": 0
+  },
+  "1": {
+   "New": 6,
+   "Lapsed": 174,
+   "At-Risk": 2,
+   "Light": 1,
+   "Regular": 0,
+   "Loyal": 0,
+   "VIP": 0
+  },
+  "2": {
+   "New": 15,
+   "Lapsed": 0,
+   "At-Risk": 0,
+   "Light": 1,
+   "Regular": 228,
+   "Loyal": 878,
+   "VIP": 448
+  },
+  "3": {
+   "New": 109,
+   "Lapsed": 145,
+   "At-Risk": 151,
+   "Light": 463,
+   "Regular": 4,
+   "Loyal": 0,
+   "VIP": 0
+  },
+  "4": {
+   "New": 37,
+   "Lapsed": 2,
+   "At-Risk": 33,
+   "Light": 470,
+   "Regular": 727,
+   "Loyal": 212,
+   "VIP": 3
+  }
+ },
+ "transition_counts": {
+  "New": {
+   "New": 0,
+   "Lapsed": 36,
+   "At-Risk": 24,
+   "Light": 64,
+   "Regular": 52,
+   "Loyal": 28,
+   "VIP": 9
+  },
+  "Lapsed": {
+   "New": 0,
+   "Lapsed": 101,
+   "At-Risk": 34,
+   "Light": 126,
+   "Regular": 41,
+   "Loyal": 13,
+   "VIP": 6
+  },
+  "At-Risk": {
+   "New": 0,
+   "Lapsed": 35,
+   "At-Risk": 19,
+   "Light": 87,
+   "Regular": 32,
+   "Loyal": 12,
+   "VIP": 1
+  },
+  "Light": {
+   "New": 0,
+   "Lapsed": 109,
+   "At-Risk": 92,
+   "Light": 568,
+   "Regular": 369,
+   "Loyal": 113,
+   "VIP": 6
+  },
+  "Regular": {
+   "New": 0,
+   "Lapsed": 28,
+   "At-Risk": 57,
+   "Light": 248,
+   "Regular": 621,
+   "Loyal": 344,
+   "VIP": 58
+  },
+  "Loyal": {
+   "New": 0,
+   "Lapsed": 12,
+   "At-Risk": 18,
+   "Light": 43,
+   "Regular": 280,
+   "Loyal": 582,
+   "VIP": 183
+  },
+  "VIP": {
+   "New": 0,
+   "Lapsed": 4,
+   "At-Risk": 8,
+   "Light": 6,
+   "Regular": 22,
+   "Loyal": 135,
+   "VIP": 276
+  },
+  "Not yet customer": {
+   "New": 35,
+   "Lapsed": 18,
+   "At-Risk": 9,
+   "Light": 46,
+   "Regular": 21,
+   "Loyal": 13,
+   "VIP": 2
+  }
+ },
+ "transition_pct": {
+  "New": {
+   "New": 0.0,
+   "Lapsed": 0.169,
+   "At-Risk": 0.113,
+   "Light": 0.3,
+   "Regular": 0.244,
+   "Loyal": 0.131,
+   "VIP": 0.042
+  },
+  "Lapsed": {
+   "New": 0.0,
+   "Lapsed": 0.315,
+   "At-Risk": 0.106,
+   "Light": 0.393,
+   "Regular": 0.128,
+   "Loyal": 0.04,
+   "VIP": 0.019
+  },
+  "At-Risk": {
+   "New": 0.0,
+   "Lapsed": 0.188,
+   "At-Risk": 0.102,
+   "Light": 0.468,
+   "Regular": 0.172,
+   "Loyal": 0.065,
+   "VIP": 0.005
+  },
+  "Light": {
+   "New": 0.0,
+   "Lapsed": 0.087,
+   "At-Risk": 0.073,
+   "Light": 0.452,
+   "Regular": 0.294,
+   "Loyal": 0.09,
+   "VIP": 0.005
+  },
+  "Regular": {
+   "New": 0.0,
+   "Lapsed": 0.021,
+   "At-Risk": 0.042,
+   "Light": 0.183,
+   "Regular": 0.458,
+   "Loyal": 0.254,
+   "VIP": 0.043
+  },
+  "Loyal": {
+   "New": 0.0,
+   "Lapsed": 0.011,
+   "At-Risk": 0.016,
+   "Light": 0.038,
+   "Regular": 0.25,
+   "Loyal": 0.521,
+   "VIP": 0.164
+  },
+  "VIP": {
+   "New": 0.0,
+   "Lapsed": 0.009,
+   "At-Risk": 0.018,
+   "Light": 0.013,
+   "Regular": 0.049,
+   "Loyal": 0.299,
+   "VIP": 0.612
+  },
+  "Not yet customer": {
+   "New": 0.243,
+   "Lapsed": 0.125,
+   "At-Risk": 0.062,
+   "Light": 0.319,
+   "Regular": 0.146,
+   "Loyal": 0.09,
+   "VIP": 0.014
+  }
+ },
+ "same_seg_rate": 0.462,
+ "within_one_rate": 0.848,
+ "psi": 0.0771,
+ "profile": {
+  "New": {
+   "customers": 213,
+   "recency": 19.0,
+   "orders12": 5.0,
+   "spend12": 251.76,
+   "aov": 29.87,
+   "spend_all": 143428.83,
+   "fut_spend_med": 1085.46,
+   "fut_spend_mean": 2411.528,
+   "active_2122": 0.981,
+   "rev_share_1820": 0.005,
+   "fut_rev_share": 0.02
+  },
+  "Lapsed": {
+   "customers": 321,
+   "recency": 360.0,
+   "orders12": 1.0,
+   "spend12": 3.05,
+   "aov": 28.245,
+   "spend_all": 213008.55,
+   "fut_spend_med": 397.64,
+   "fut_spend_mean": 897.869,
+   "active_2122": 0.888,
+   "rev_share_1820": 0.008,
+   "fut_rev_share": 0.011
+  },
+  "At-Risk": {
+   "customers": 186,
+   "recency": 127.5,
+   "orders12": 5.0,
+   "spend12": 213.46,
+   "aov": 28.93,
+   "spend_all": 237974.66,
+   "fut_spend_med": 653.715,
+   "fut_spend_mean": 1148.939,
+   "active_2122": 0.962,
+   "rev_share_1820": 0.008,
+   "fut_rev_share": 0.008
+  },
+  "Light": {
+   "customers": 1257,
+   "recency": 17.0,
+   "orders12": 9.0,
+   "spend12": 367.92,
+   "aov": 27.375,
+   "spend_all": 1483802.11,
+   "fut_spend_med": 1158.5,
+   "fut_spend_mean": 1688.457,
+   "active_2122": 0.994,
+   "rev_share_1820": 0.053,
+   "fut_rev_share": 0.081
+  },
+  "Regular": {
+   "customers": 1356,
+   "recency": 7.0,
+   "orders12": 28.0,
+   "spend12": 1280.835,
+   "aov": 29.082,
+   "spend_all": 4446474.7,
+   "fut_spend_med": 2953.23,
+   "fut_spend_mean": 3487.929,
+   "active_2122": 0.999,
+   "rev_share_1820": 0.158,
+   "fut_rev_share": 0.18
+  },
+  "Loyal": {
+   "customers": 1118,
+   "recency": 3.0,
+   "orders12": 58.0,
+   "spend12": 2964.19,
+   "aov": 31.008,
+   "spend_all": 7793462.8,
+   "fut_spend_med": 6200.725,
+   "fut_spend_mean": 6845.877,
+   "active_2122": 1.0,
+   "rev_share_1820": 0.277,
+   "fut_rev_share": 0.292
+  },
+  "VIP": {
+   "customers": 451,
+   "recency": 1.0,
+   "orders12": 115.0,
+   "spend12": 6877.18,
+   "aov": 34.98,
+   "spend_all": 13784791.81,
+   "fut_spend_med": 13022.01,
+   "fut_spend_mean": 23684.699,
+   "active_2122": 1.0,
+   "rev_share_1820": 0.491,
+   "fut_rev_share": 0.408
+  }
+ },
+ "top12_sitewide_cats": [
+  "ABIS_BOOK",
+  "PET_FOOD",
+  "GIFT_CARD",
+  "NUTRITIONAL_SUPPLEMENT",
+  "SHIRT",
+  "ELECTRONIC_CABLE",
+  "HEALTH_PERSONAL_CARE",
+  "CELLULAR_PHONE_CASE",
+  "PANTS",
+  "MEDICATION",
+  "SKIN_MOISTURIZER",
+  "GROCERY"
+ ],
+ "cat_lift_top12": {
+  "New": {
+   "ABIS_BOOK": 0.55,
+   "PET_FOOD": 0.46,
+   "GIFT_CARD": 2.6,
+   "NUTRITIONAL_SUPPLEMENT": 0.64,
+   "SHIRT": 1.15,
+   "ELECTRONIC_CABLE": 0.8,
+   "HEALTH_PERSONAL_CARE": 1.09,
+   "CELLULAR_PHONE_CASE": 0.93,
+   "PANTS": 1.25,
+   "MEDICATION": 1.1,
+   "SKIN_MOISTURIZER": 1.66,
+   "GROCERY": 0.95
+  },
+  "Lapsed": {
+   "ABIS_BOOK": 1.08,
+   "PET_FOOD": 0.81,
+   "GIFT_CARD": 0.96,
+   "NUTRITIONAL_SUPPLEMENT": 0.79,
+   "SHIRT": 1.11,
+   "ELECTRONIC_CABLE": 1.02,
+   "HEALTH_PERSONAL_CARE": 1.18,
+   "CELLULAR_PHONE_CASE": 2.05,
+   "PANTS": 0.91,
+   "MEDICATION": 0.72,
+   "SKIN_MOISTURIZER": 1.29,
+   "GROCERY": 0.54
+  },
+  "At-Risk": {
+   "ABIS_BOOK": 1.22,
+   "PET_FOOD": 0.24,
+   "GIFT_CARD": 1.41,
+   "NUTRITIONAL_SUPPLEMENT": 0.88,
+   "SHIRT": 0.83,
+   "ELECTRONIC_CABLE": 1.53,
+   "HEALTH_PERSONAL_CARE": 1.29,
+   "CELLULAR_PHONE_CASE": 1.15,
+   "PANTS": 1.18,
+   "MEDICATION": 0.67,
+   "SKIN_MOISTURIZER": 0.83,
+   "GROCERY": 0.75
+  },
+  "Light": {
+   "ABIS_BOOK": 1.47,
+   "PET_FOOD": 0.51,
+   "GIFT_CARD": 1.4,
+   "NUTRITIONAL_SUPPLEMENT": 0.79,
+   "SHIRT": 1.01,
+   "ELECTRONIC_CABLE": 1.32,
+   "HEALTH_PERSONAL_CARE": 1.01,
+   "CELLULAR_PHONE_CASE": 1.42,
+   "PANTS": 0.97,
+   "MEDICATION": 0.62,
+   "SKIN_MOISTURIZER": 0.99,
+   "GROCERY": 0.92
+  },
+  "Regular": {
+   "ABIS_BOOK": 1.18,
+   "PET_FOOD": 0.89,
+   "GIFT_CARD": 1.22,
+   "NUTRITIONAL_SUPPLEMENT": 0.93,
+   "SHIRT": 0.93,
+   "ELECTRONIC_CABLE": 1.09,
+   "HEALTH_PERSONAL_CARE": 0.96,
+   "CELLULAR_PHONE_CASE": 1.25,
+   "PANTS": 1.0,
+   "MEDICATION": 0.8,
+   "SKIN_MOISTURIZER": 1.05,
+   "GROCERY": 0.93
+  },
+  "Loyal": {
+   "ABIS_BOOK": 1.0,
+   "PET_FOOD": 1.08,
+   "GIFT_CARD": 0.98,
+   "NUTRITIONAL_SUPPLEMENT": 1.04,
+   "SHIRT": 1.07,
+   "ELECTRONIC_CABLE": 0.98,
+   "HEALTH_PERSONAL_CARE": 1.0,
+   "CELLULAR_PHONE_CASE": 0.95,
+   "PANTS": 1.04,
+   "MEDICATION": 0.98,
+   "SKIN_MOISTURIZER": 1.05,
+   "GROCERY": 1.01
+  },
+  "VIP": {
+   "ABIS_BOOK": 0.78,
+   "PET_FOOD": 1.14,
+   "GIFT_CARD": 0.74,
+   "NUTRITIONAL_SUPPLEMENT": 1.07,
+   "SHIRT": 0.96,
+   "ELECTRONIC_CABLE": 0.88,
+   "HEALTH_PERSONAL_CARE": 1.01,
+   "CELLULAR_PHONE_CASE": 0.76,
+   "PANTS": 0.95,
+   "MEDICATION": 1.26,
+   "SKIN_MOISTURIZER": 0.9,
+   "GROCERY": 1.08
+  }
+ },
+ "distinctive_cats": {
+  "New": {
+   "GIFT_CARD": 2.6,
+   "ABIS_BOOK": 0.55
+  },
+  "Lapsed": {
+   "Grocery": 96.89,
+   "CELLULAR_PHONE_CASE": 2.05,
+   "ABIS_BOOK": 1.08,
+   "GIFT_CARD": 0.96,
+   "PET_FOOD": 0.81
+  },
+  "At-Risk": {
+   "DRESS": 4.91,
+   "GIFT_CARD": 1.41,
+   "ABIS_BOOK": 1.22
+  },
+  "Light": {
+   "ABIS_MUSIC": 2.21,
+   "DOWNLOADABLE_VIDEO_GAME": 1.82,
+   "EARRING": 1.59,
+   "NECKLACE": 1.53,
+   "HEADPHONES": 1.5
+  },
+  "Regular": {
+   "PIERCING_JEWELRY": 1.42,
+   "HAIR_TRIMMER": 1.35,
+   "CELLULAR_PHONE": 1.33,
+   "DOWNLOADABLE_VIDEO_GAME": 1.33,
+   "SKIN_TREATMENT_MASK": 1.32
+  },
+  "Loyal": {
+   "THREAD_CORD": 1.27,
+   "DAIRY_BASED_CHEESE": 1.26,
+   "BREAD": 1.22,
+   "PILLOWCASE": 1.22,
+   "SUGAR_SUBSTITUTE": 1.21
+  },
+  "VIP": {
+   "BABY_FORMULA": 2.21,
+   "FRUIT": 1.67,
+   "PAPER_TOWEL": 1.66,
+   "WALL_PLATE": 1.63,
+   "FACIAL_TISSUE": 1.6
+  }
+ },
+ "backtest_cat20": {
+  "New": {
+   "sitewide": 0.2152,
+   "segment": 0.2194
+  },
+  "Lapsed": {
+   "sitewide": 0.1863,
+   "segment": 0.1676
+  },
+  "At-Risk": {
+   "sitewide": 0.1972,
+   "segment": 0.1827
+  },
+  "Light": {
+   "sitewide": 0.2117,
+   "segment": 0.2049
+  },
+  "Regular": {
+   "sitewide": 0.2225,
+   "segment": 0.2198
+  },
+  "Loyal": {
+   "sitewide": 0.2175,
+   "segment": 0.2194
+  },
+  "VIP": {
+   "sitewide": 0.2064,
+   "segment": 0.2148
+  },
+  "ALL": {
+   "sitewide": 0.2142,
+   "segment": 0.2157
+  }
+ },
+ "backtest_item100": {
+  "New": {
+   "sitewide": 0.0216,
+   "segment": 0.0207
+  },
+  "Lapsed": {
+   "sitewide": 0.0135,
+   "segment": 0.0084
+  },
+  "At-Risk": {
+   "sitewide": 0.0138,
+   "segment": 0.0115
+  },
+  "Light": {
+   "sitewide": 0.0148,
+   "segment": 0.0143
+  },
+  "Regular": {
+   "sitewide": 0.0169,
+   "segment": 0.0165
+  },
+  "Loyal": {
+   "sitewide": 0.0134,
+   "segment": 0.0139
+  },
+  "VIP": {
+   "sitewide": 0.0234,
+   "segment": 0.026
+  },
+  "ALL": {
+   "sitewide": 0.0173,
+   "segment": 0.018
+  }
+ },
+ "eda_year": {
+  "2018": {
+   "rows": 227412,
+   "customers": 4301,
+   "revenue": 7795388.0
+  },
+  "2019": {
+   "rows": 267933,
+   "customers": 4540,
+   "revenue": 8695204.0
+  },
+  "2020": {
+   "rows": 411142,
+   "customers": 4743,
+   "revenue": 11612352.0
+  },
+  "2021": {
+   "rows": 469829,
+   "customers": 4882,
+   "revenue": 13423368.0
+  },
+  "2022": {
+   "rows": 444093,
+   "customers": 4888,
+   "revenue": 12973069.0
+  },
+  "2023": {
+   "rows": 40402,
+   "customers": 2193,
+   "revenue": 1519180.0
+  },
+  "2024": {
+   "rows": 7,
+   "customers": 7,
+   "revenue": 4868.0
+  }
+ },
+ "eda_missing": {
+  "Date": 0,
+  "PricePerUnit": 0,
+  "Quantity": 0,
+  "DeliveryState": 87812,
+  "ProductISBN": 973,
+  "ProductCategory": 89458,
+  "CustomerID": 0,
+  "Revenue": 0
+ },
+ "eda_dups": 11633,
+ "eda_rows": 1860818,
+ "eda_bulk_accounts_q50": 45,
+ "eda_top1pct_rev_share": 0.278,
+ "eda_top20pct_rev_share": 0.674,
+ "eda_n_categories": 1871
+}

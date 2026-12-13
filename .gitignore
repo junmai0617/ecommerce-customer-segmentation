@@ -1,0 +1,9 @@
+# Course data and customer-level files are not published
+*.pkl
+*.parquet
+data/
+*raw*.csv
+
+__pycache__/
+.venv/
+.DS_Store

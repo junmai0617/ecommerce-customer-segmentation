@@ -1,0 +1,28 @@
+{
+ "n": 4902,
+ "k": 735,
+ "top_min_orders12": 72.0,
+ "top_seg_mix": {
+  "VIP": 385,
+  "Loyal": 323,
+  "Regular": 19,
+  "New": 8
+ },
+ "top_share_future_sales": 0.45474647726304845,
+ "top_share_2020_sales": 0.5136106023469927,
+ "top_annual_spend": 8105.959741496599,
+ "rest_annual_spend": 1714.3418130549558,
+ "top_days_per_year": 105.63945578231292,
+ "rest_days_per_year": 28.91912646988241,
+ "top_base": 1215893961.22449,
+ "rest_base": 1457190541.0967124,
+ "total_base": 2673084502.3212023,
+ "top_gain": 243178792.244898,
+ "rest_gain_lo": 43715716.23290137,
+ "rest_gain_hi": 72859527.05483562,
+ "top_gain_pct_total": 0.09097310318238387,
+ "top_share_of_upside_lo": 0.7694598325409553,
+ "top_share_of_upside_hi": 0.8476244231203742,
+ "top_sales_2122": 11915760.82,
+ "rest_sales_2122": 14287324.670000002
+}
